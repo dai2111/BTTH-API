@@ -1,0 +1,17 @@
+{
+  "name": "core-service",
+  "version": "1.0.0",
+  "description": "Core Processing Service with AI Analysis and Kafka Consumer",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "kafkajs": "^2.2.4",
+    "pg": "^8.21.0",
+    "axios": "^1.17.0",
+    "dotenv": "^17.4.2",
+    "winston": "^3.19.0",
+    "uuid": "^10.0.0"
+  }
+}

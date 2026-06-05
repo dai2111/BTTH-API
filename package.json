@@ -1,0 +1,12 @@
+{
+  "name": "fb-api-root",
+  "version": "1.0.0",
+  "description": "Root project for fb-api workspace and testing scripts",
+  "scripts": {
+    "test:e2e": "node test-e2e.js"
+  },
+  "dependencies": {
+    "axios": "^1.17.0",
+    "uuid": "^10.0.0"
+  }
+}

@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+services/backend-api/node_modules/
+services/webhook-service/node_modules/
+services/core-service/node_modules/
+
+# Environment Variables
+.env
+services/backend-api/.env
+services/webhook-service/.env
+services/core-service/.env
+
+# Log files
+*.log
+services/backend-api/facebook-api-requests.log
+services/webhook-service/webhook-service.log
+services/core-service/core-service.log
+
+# Databases / Metrics data
+postgres_data/
+prometheus_data/
+
+# IDE files
+.idea/
+.vscode/
+.DS_Store

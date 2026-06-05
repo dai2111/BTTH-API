@@ -1,0 +1,23 @@
+### 1. TEST TẠO BÀI VIẾT THÀNH CÔNG (POST /post)
+POST http://localhost:3000/post
+Content-Type: application/json
+x-user-role: admin
+
+{
+  "message": "Xin chào! Đây là bài viết tự động từ Backend API."
+}
+
+###
+
+### 2. TEST LẤY DANH SÁCH BÀI VIẾT THÀNH CÔNG (GET /posts)
+GET http://localhost:3000/posts
+
+###
+
+### 3. TEST CƠ CHẾ XỬ LÝ LỖI CHUẨN HÓA (Gửi body trống)
+POST http://localhost:3000/post
+Content-Type: application/json
+x-user-role: admin
+
+{
+}
